@@ -1,30 +1,25 @@
-# 🧠 Ksenia Galaktionova | AI Learning Experience Designer & EdTech Builder
+# Xenia Galaktionova · Learning Experience Design
 
-> Architecting AI-driven learning environments by bridging 14 years of cognitive psychology and pedagogy with modern product development.
+A portfolio of adult learning design, AI-enabled practice, and digital products. It brings together 14+ years of teaching adults, corporate customer education, and independent product work.
 
-**🌐 Live Portfolio & Case Studies:** [xenia19.github.io/portfolio](https://xenia19.github.io/portfolio)
+[View the portfolio](https://xenia19.github.io/portfolio/) · [GitHub profile](https://github.com/xenia19) · [LinkedIn](https://www.linkedin.com/in/ksenia-galaktionova-a60b30b0/)
 
----
+## Selected case studies
 
-## 🚀 About Me: From Psychology to AI-Native Products
+- **Spanish Learning Platform.** Connects live teaching, individual assignments, independent practice, and a teacher review workflow for selected AI feedback. [Read the case study](https://xenia19.github.io/portfolio/case-studies/spanish-platform.html)
+- **Tranquilo.Quest.** Explores how narrative, listening, guided practice, and simulated calls can support rehearsal of everyday Spanish. [Read the prototype case study](https://xenia19.github.io/portfolio/case-studies/tranquilo.html)
+- **Positive Audio Affirmations.** An Android product case on audio routines, localization, and responding to user feedback. Google Play shows 10K+ downloads. [Read the case study](https://github.com/xenia19/affirmations-app)
+- **Clases con Xenia Booking.** A teaching operations tool for lesson scheduling, calendar sync, credit tracking, and reminders. [Read the case study](https://github.com/xenia19/calendar-clases-con-xenia)
 
-I don't just write code; I design systems that change human behavior. After 14+ years of applying Task-Based Language Teaching (TBLT) and cognitive psychology to adult education, I transitioned into software development to build the learning tools I wished I had.
+I use AI-assisted coding in my learning projects and define the learning goals, scenarios, feedback rules, and quality criteria.
 
-My work focuses on solving the hardest problems in EdTech — output anxiety, drill fatigue, and knowledge transfer — by combining instructional design with Conversational AI and frontend architecture.
+## Local review
 
----
+The portfolio uses React and Vite with GitHub Pages under `/portfolio/`. The case studies in `public/case-studies/` are static pages.
 
-## 🛠️ Core Competencies
+~~~sh
+npm install
+npm run dev
+~~~
 
-* **AI & Product Architecture:** Prompt Engineering, Context Window Management, Conversational AI flows, Intent-based systems (DeepSeek, ElevenLabs).
-* **Learning Science:** Cognitive Load Management, TBLT, Spaced Repetition, Behavioral Activation.
-* **Engineering & Delivery:** React, React Native, JavaScript, Firebase, Tailwind CSS, Vite.
-* **Product Management:** End-to-end lifecycle, mobile monetization (RevenueCat), habit-building retention loops.
-
----
-
-## 📂 Featured Systems
-
-* **Tranquilo.Quest** — An AI-native survival simulator for expats. Engineered graduated output pressure and intent-based AI evaluation to cure language anxiety.
-* **Positive Audio Affirmations (10k+ Downloads)** — Mobile habit-building app. Designed retention loops grounded in behavioral psychology to drive Monthly Recurring Revenue.
-* **The Spanish LXP** — Gamified immersion platform. Architected continuous narrative progression and natural error correction using LLMs.
+Open the local URL printed by Vite. The repository also provides `npm run lint`, `npm run build`, and `npm run check:site` for verification. Use `npm run preview` to inspect a production build locally.
