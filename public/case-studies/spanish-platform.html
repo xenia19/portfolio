@@ -4,11 +4,11 @@
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>Spanish Learning Platform — Case Study | Ksenia Galaktionova</title>
-<meta name="description" content="A Spanish-learning platform designed for individual teaching and independent practice, used in my teaching for more than one year. Learning design, teacher authoring, selected AI feedback, and evaluation plans." />
+<meta name="description" content="I designed and built a Spanish learning platform for adult expats in Spain. See how I plan practice between lessons and test the feedback learners receive on their writing." />
 <link rel="canonical" href="https://xenia19.github.io/portfolio/case-studies/spanish-platform.html" />
 <meta property="og:type" content="article" />
 <meta property="og:title" content="Spanish Learning Platform — Personalized & Interactive Learning" />
-<meta property="og:description" content="A case study in adult learning design: individual lessons, independent practice, teacher workflows, and selected AI integration. Used in my teaching for more than one year." />
+<meta property="og:description" content="I designed and built a Spanish learning platform for adult expats in Spain. Approximately 50 learners have used it over more than a year." />
 <meta property="og:url" content="https://xenia19.github.io/portfolio/case-studies/spanish-platform.html" />
 <meta name="twitter:card" content="summary" />
 <meta name="twitter:title" content="Spanish Learning Platform | Ksenia Galaktionova" />
@@ -23,10 +23,14 @@
 <nav class="topbar" aria-label="Case study navigation"><div class="topbar-inner"><a href="../#projects" class="back-link"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="19" y1="12" x2="5" y2="12"></line><polyline points="12 19 5 12 12 5"></polyline></svg>Back to portfolio</a><span class="topbar-meta">Case study 01 · Teaching platform</span></div></nav>
 <main id="main" tabindex="-1">
 <section class="hero" id="overview"><div class="container hero-content">
-<p class="eyebrow">Adult learning · Learning experience design · Educational technology</p>
-<h1>Spanish Learning Platform<br /><em>From live lessons to independent practice.</em></h1>
-<p class="hero-subtitle">A custom learning environment I use to connect individual Spanish lessons, personalized assignments, and teacher review.</p>
-<div class="hero-meta"><div class="hero-meta-item"><span class="hero-meta-label">Teaching use</span><span class="hero-meta-value">Used in my teaching<br />More than one year</span></div><div class="hero-meta-item"><span class="hero-meta-label">My ownership</span><span class="hero-meta-value">Pedagogy, activities, personalized paths, and teaching workflows</span></div><div class="hero-meta-item"><span class="hero-meta-label">Implementation</span><span class="hero-meta-value">Independent development with substantial AI-assisted coding<br />React · Firebase</span></div></div><figure class="curve-container platform-recording"><video controls playsinline preload="metadata" aria-label="Recording of the platform’s learner passport and learning path" aria-describedby="platform-video-caption"><source src="../img/passport-demo.mp4" type="video/mp4" /><a href="../img/passport-demo.mp4">Open the learner passport recording</a></video><figcaption id="platform-video-caption" class="curve-caption"><strong>Finding the next lesson.</strong> The learner passport presents the learning path in one place, giving assigned learning a visible home between sessions.</figcaption></figure>
+<p class="eyebrow">Adult learning · Instructional design</p>
+<h1>Spanish <em>Learning Platform</em></h1>
+<p class="hero-subtitle">I designed and built this platform for adult expats in Spain using AI-assisted coding. I created the levels, modules and exercises, and built the tools I use to assign and review work.</p>
+<div class="hero-meta">
+  <div class="hero-meta-item"><span class="hero-meta-label">Teaching reach</span><span class="hero-meta-value">Approximately 50 learners over more than a year</span></div>
+  <div class="hero-meta-item"><span class="hero-meta-label">Teaching format</span><span class="hero-meta-value">Individual lessons and independent practice</span></div>
+  <div class="hero-meta-item"><span class="hero-meta-label">Implementation</span><span class="hero-meta-value">React · Firebase</span></div>
+</div><figure class="curve-container platform-recording"><video controls playsinline preload="metadata" aria-label="Recording of the platform’s learner passport and learning path" aria-describedby="platform-video-caption"><source src="../img/passport-demo.mp4" type="video/mp4" /><a href="../img/passport-demo.mp4">Open the learner passport recording</a></video><figcaption id="platform-video-caption" class="curve-caption"><strong>Finding the next lesson.</strong> The learner passport presents the learning path in one place, giving assigned learning a visible home between sessions.</figcaption></figure>
 
 
 
@@ -34,25 +38,29 @@
 
 <div class="container reveal"><nav class="key-decisions" aria-label="On this page"><p class="key-decisions-label">In this case study</p><ul class="decisions-list"><li><a href="#overview" class="back-link">Overview & role</a></li><li><a href="#context" class="back-link">Problem & audience</a></li><li><a href="#objectives" class="back-link">Objectives & approach</a></li><li><a href="#experience" class="back-link">Learner experience</a></li><li><a href="#authoring" class="back-link">Teacher authoring</a></li><li><a href="#ai" class="back-link">AI & oversight</a></li><li><a href="#evidence" class="back-link">Teaching use</a></li><li><a href="#limitations" class="back-link">Reflection & next steps</a></li></ul></nav></div>
 
-<section class="block" id="context"><div class="container reveal"><div class="section-label"><span>02 / Learning problem & audience</span></div><h2>Keep the learning connected between sessions.</h2>
-<p>My adult Spanish learners have different starting points and support needs. In a live lesson I can explain a prompt, adjust the challenge, or discuss an error. Between sessions, learners need a clear next step and support they can use independently.</p>
-<p>I designed the platform around three needs: assign relevant practice to each learner, connect explanations to active use of Spanish, and bring independent work back into the teaching conversation.</p>
+<section class="block" id="context"><div class="container reveal"><div class="section-label"><span>02 / Learning problem & audience</span></div><h2>What happens between a lesson and a real conversation?</h2>
+<p>The adults I teach are learning Spanish while living in Spain. Finding time to practise regularly is hard. A learner might know how to ask for an appointment in class and still dread making the call. A formal writing exercise gives them little practice deciding what to say when their landlord needs to arrange a repair.</p>
+<p>I designed the platform around those moments. Learners can plan a manageable week and rehearse a conversation before they need it. I can read what they wrote between lessons and choose what we work on together next.</p>
 </div></section>
 
 <section class="block" id="objectives"><div class="container reveal"><div class="section-label"><span>03 / Learning objectives & design approach</span></div><h2>Match the activity to the language goal.</h2>
 <p>I organize practice around a progression from understanding language in context to using it with less support. The objective determines both the activity and how the response is reviewed.</p>
 <div class="evaluation-framework" role="region" aria-label="Learning objectives, activities, and feedback" tabindex="0"><h3>Objective → activity → feedback</h3><div class="metric-desc">Learning objective Activity design Feedback or assessment </div><ul class="metrics-list"><li><div class="metric-name">Recognize target vocabulary and language patterns.</div><div class="metric-desc">Contextual explanations followed by closed-answer practice.</div><div class="metric-desc">Reference-answer checking for constrained responses.</div></li><li><div class="metric-name">Interpret spoken Spanish.</div><div class="metric-desc">Listening activities with the support available for that task.</div><div class="metric-desc">Activity feedback and discussion of misunderstandings during teaching.</div></li><li><div class="metric-name">Use Spanish for a communicative purpose.</div><div class="metric-desc">Scenario responses and guided role-play, moving toward more open production.</div><div class="metric-desc">Teacher review in live lessons; selected AI feedback in independent activities.</div></li></ul></div>
 <p>Diagnostic and final tasks help frame what to practise and revisit. Completing an activity records participation; demonstrating language use requires examining the response and the support needed.</p>
+<!--
+<details class="key-decisions">
+  <summary id="email-example"><strong>A2 example · Email a clinic to change an appointment</strong></summary>
+  <p>I designed and built this module and have yet to teach it. Learners start with a model email that explains why the appointment needs to change and suggests another time. They practise with partially completed emails before writing a message they need to send. I planned a live rehearsal in which I would play the recipient.</p>
+</details>
+-->
 </div></section>
 
-<section class="block" id="experience"><div class="container reveal"><div class="section-label"><span>04 / Learner experience</span></div><h2>A clear next step, with a route back to review.</h2>
-
-<p>The dashboard brings together assigned materials, homework, and previous attempts. The sequence below summarizes my instructional approach; the activities and their order vary by lesson.</p>
-<ol class="metrics-list" aria-label="Instructional approach across lessons and independent practice">
-<li><div class="metric-name">Encounter language in context</div><div class="metric-desc">Explanations and listening give vocabulary and patterns meaning before the learner is asked to use them.</div></li>
-<li><div class="metric-name">Practise with support</div><div class="metric-desc">Interactive exercises, cues, and hints let the learner rehearse language with a more constrained response.</div></li>
-<li><div class="metric-name">Use it to communicate</div><div class="metric-desc">Scenario-based practice and role-play ask the learner to choose language for a purpose. In live sessions, I am the conversation partner.</div></li>
-<li><div class="metric-name">Review and revisit</div><div class="metric-desc">Feedback, attempt history, and vocabulary review support independent practice. I review student work to decide what needs attention next.</div></li>
+<section class="block" id="experience"><div class="container reveal"><div class="section-label"><span>04 / Learner experience</span></div><h2>A week of practice between lessons</h2>
+<ol class="metrics-list" aria-label="Examples of learner tasks">
+  <li><div class="metric-name">Decide what fits this week</div><div class="metric-desc">Learners choose how many days to spend on each kind of practice and how many new words to learn. They can see the time estimate before committing to the plan.</div></li>
+  <li><div class="metric-name">Use a short break to recall words</div><div class="metric-desc">A word game or crossword gives a learner something specific to practise in a few spare minutes. One A2 crossword uses vocabulary they might meet in a flat listing or on a viewing.</div></li>
+  <li><div class="metric-name">Write to someone who needs an answer</div><div class="metric-desc">In a simulated message exchange, the learner writes to a landlord about a broken boiler and asks for a repair. In another assignment, they write to a friend to explain why their Saturday plans need to change. The recipient gives them a reason to choose what to say and how to say it.</div></li>
+  <li><div class="metric-name">Rehearse a phone call</div><div class="metric-desc">To practise booking a medical appointment, the learner speaks to an AI playing the receptionist. They have to listen to the reply and respond while the call is still in progress.</div></li>
 </ol>
 </div></section>
 
@@ -64,32 +72,29 @@
 <li><strong>Assign and personalize.</strong> Assign content to individual students and manage their paths, connecting the live lesson with relevant homework.</li>
 <li><strong>Review and respond.</strong> Examine student work, intervene where needed, and use it to plan the next session.</li>
 </ol>
-<p>This workflow reduces fragmentation between lesson preparation, homework, and follow-up: I can plan the next teaching decision around the learner’s work.</p>
+<p style="margin-top: 24px;">This workflow reduces fragmentation between lesson preparation, homework, and follow-up: I can plan the next teaching decision around the learner’s work.</p>
 </div></section>
 
-<section class="block" id="ai"><div class="container reveal"><div class="section-label"><span>06 / AI integration & human oversight</span></div><h2>Choose feedback for the kind of response.</h2>
-<p>Open-ended language can be appropriate in several forms. I use AI selectively where a predefined answer is too restrictive, while keeping teacher judgment part of the learning workflow.</p>
-
-<h3>Deterministic answer checking</h3><p>Checks constrained activities against reference answers, where the expected response can be defined in advance.</p>
-<h3>Selected AI-assisted feedback</h3><p>Supports selected written, voice, and dialogue activities where wording can vary and a contextual response is useful.</p>
-<h3>Learner self-assessment</h3><p>Offers opportunities to reflect on a response and identify language to revisit.</p>
-<h3>Teacher review and intervention</h3><p>I interpret errors in context, review student work, and decide whether to correct feedback or provide more support.</p>
-<h3>AI-assisted content generation</h3><p>Helps draft learning material; I define the objective, activity, and instructional sequence.</p>
-
-<aside class="key-decisions" aria-label="Voice feedback design example"><div class="section-label"><span>Example from the voice-feedback design</span></div><h3>Clarify the question before giving the answer.</h3>
-<p>The feedback prompt includes a self-modelling move: <span lang="es">“¿Su nombre?” → “Yo soy María. ¿Y usted?”</span> This gives a usable language cue while leaving the learner to supply their own name.</p>
-<p>AI is intended to reformulate around the current turn and learner attempt. A fixed answer key would offer less flexibility; the trade-off is that the generated feedback needs teacher validation.</p></aside>
+<section class="block" id="ai"><div class="container reveal"><div class="section-label"><span>06 / AI integration & human oversight</span></div><h2>When should a different answer count?</h2>
+<aside class="key-decisions" aria-labelledby="writing-feedback"><div class="section-label"><span>Reviewing written homework</span></div><h3 id="writing-feedback">Check the message and the language separately.</h3>
+<p>When I reviewed learners’ homework, I found that the AI sometimes rejected a valid answer and sometimes let an error pass. I revised the feedback rules, then ran the same answers through the grader again to see what a learner would be told.</p>
+<p>I ask two questions when reviewing a response. Did the learner do what the task asked? Is the Spanish they used accurate? In a message asking for a repair, an appropriate synonym can do the job. If an exercise asks for a particular verb form and the learner uses a different, grammatical one, the feedback should point them back to the form they need to practise. I set those rules with the learner’s level and the purpose of the task in mind.</p>
+<p>For free writing, when the grader proposes a correction, a second pass checks it against the original text. It can keep the correction, drop it if the wording is already acceptable, or send an uncertain case to me for review.</p></aside>
+<h3>Testing feedback in an AI-assisted role-play</h3>
+<p>I designed written role-plays that let learners practise everyday conversations in Spanish. A character speaks first, and the learner types what they would say next. The activity checks straightforward answers against preset rules and uses AI when a response needs to be interpreted in context.</p>
+<p>To test the feedback, I built a script that replays each turn with plausible learner responses: valid alternatives, minor typos, and common mistakes such as using an infinitive instead of a conjugated verb. The report shows what the learner would see: credit, a prompt to try again, or a note that I’ll review the answer. Where a response needs AI, I can test it with the same system learners use. That helps me spot both kinds of error: rejecting a valid response and accepting one that misses the point of the exercise.</p>
+<p>Elsewhere on the platform, fixed-answer practice uses answer keys. Learners can reflect on their responses, and I can review their work or correct feedback. I also use AI to draft materials, then choose the objective and sequence myself.</p>
 <p class="further-reading">Explore the <a href="pedagogy-architecture.html">pedagogy and course-delivery notes</a> or <a href="voice-architecture.html">voice-feedback design notes</a> for a closer look at these decisions.</p>
 </div></section>
 
 <section class="block" id="evidence"><div class="container reveal"><div class="section-label"><span>07 / Real-world use & evidence</span></div><h2>Part of my teaching practice for over a year.</h2>
-<p>I have used the platform in my teaching for more than one year, both in live lessons and for independent practice between sessions. Learner activities, personalized assignments, teacher content tools, and work review form an operational teaching workflow.</p>
-<p>Regular teaching use gives me practical experience of selecting material, supporting learners, and reviewing their work. Measured learning effectiveness has not yet been established.</p>
+<p>Approximately 50 learners have used the platform over more than a year, in individual Spanish lessons and for practice between sessions. That figure describes the reach of my teaching. I have yet to measure learning gains.</p>
 </div></section>
 
-<section class="block" id="limitations"><div class="container reveal"><div class="section-label"><span>08 / Reflection, limitations & next steps</span></div><div class="honest-box"><h3>Make the learning signals more useful.</h3>
-<p><strong>Clarify progress.</strong> Completion logic is inconsistent in some areas. I would distinguish opening, attempting, and finishing an activity so progress gives learners and teachers a clearer next step.</p><p><strong>Give lessons a shared structure.</strong> Content organization varies. A consistent core sequence would make independent practice easier to follow and authoring easier to maintain, with room for individual needs.</p><p><strong>Validate AI feedback.</strong> I would compare representative responses with teacher judgments, including acceptable alternatives, unsuitable corrections, and failures.</p>
-<p>For the next evaluation, I would observe assignment-to-review tasks and use a new communicative scenario with a later follow-up, recording the support required. This would examine usability and language transfer alongside completion.</p>
+<section class="block" id="limitations"><div class="container reveal"><div class="section-label"><span>08 / Reflection, limitations & next steps</span></div><div class="honest-box"><h3>What I can check now, and what I would test next</h3>
+<p><strong>In place.</strong> I rerun the same Escena turns after a rule change. I look for cases where a valid alternative gets blocked or a wrong verb form passes without feedback.</p>
+<p><strong>Next step for writing.</strong> I would extend these repeatable tests to complete, free-form messages. I would assess a sample myself before looking at the AI feedback, then compare the two judgements for task completion, valid alternatives and missed errors.</p>
+<p><strong>Next step for learning.</strong> Completion is recorded inconsistently across activities. I would distinguish opening, attempting and finishing a task, use a shared lesson structure with room for individual needs, and revisit a communicative task later in a new scenario to see what the learner can do and how much support they need.</p>
 </div></div></section>
 </main>
 <footer><div class="container"><h2>Explore another design context.</h2><p>Tranquilo.Quest explores narrative and conversational practice as an experimental prototype.</p><div class="cta-group"><a class="cta cta-primary" href="tranquilo.html">Read the Tranquilo.Quest case study →</a><a href="../#projects" class="cta cta-secondary">Back to portfolio</a><a href="mailto:xenia13@protonmail.com" class="cta cta-secondary">Get in touch</a></div></div></footer>
