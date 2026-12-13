@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Teaching the Russian genitive to English speakers — Case study | Ksenia Galaktionova</title>
+<meta name="description" content="A self-paced A2 lab that teaches the Russian genitive to English speakers through can-do functions, rule discovery and feedback on 14 typical L1-English errors.">
+<link rel="canonical" href="https://xenia19.github.io/portfolio/case-studies/russian-genitive.html">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Teaching the Russian genitive to English speakers">
+<meta property="og:description" content="A self-paced A2 lab that teaches the Russian genitive to English speakers through can-do functions, rule discovery and feedback on 14 typical L1-English errors.">
+<meta property="og:url" content="https://xenia19.github.io/portfolio/case-studies/russian-genitive.html">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root { --bg:#fff; --soft:#F7F7F5; --ink:#1A1A1A; --ink2:#4A4A4A; --fade:#6B6B6B; --rule:#E5E5E2; --accent:#2A5A8A;
+  --one:#2E7D5B; --few:#B7791F; --many:#7B3FA0; --sans:"Inter",-apple-system,BlinkMacSystemFont,"Helvetica Neue",sans-serif; --col:44rem; --wide:62rem; }
+* { box-sizing:border-box; margin:0; padding:0; }
+html { scroll-behavior:smooth; -webkit-font-smoothing:antialiased; }
+body { background:var(--bg); color:var(--ink); font-family:var(--sans); font-size:16px; line-height:1.6; }
+a { color:var(--accent); text-underline-offset:2px; }
+.ru { font-family:"Segoe UI","Helvetica Neue",Arial,sans-serif; font-weight:500; }
+.skip-link { position:fixed; top:-100px; left:16px; background:#fff; padding:12px 20px; z-index:100; }
+.skip-link:focus { top:12px; }
+.topnav { max-width:var(--wide); margin:0 auto; padding:1.2rem 1.5rem; display:flex; justify-content:space-between; gap:1rem; flex-wrap:wrap; font-size:.85rem; }
+.topnav a { color:var(--ink2); text-decoration:none; font-weight:500; }
+.topnav .series { letter-spacing:.08em; text-transform:uppercase; font-weight:600; font-size:.7rem; color:var(--fade); }
+main { max-width:var(--wide); margin:0 auto; padding:0 1.5rem 3rem; }
+header, section { max-width:var(--wide); }
+header { padding:2.5rem 0 1rem; }
+.label, .section-tag { font-size:.72rem; letter-spacing:.12em; text-transform:uppercase; font-weight:600; color:var(--accent); margin-bottom:.6rem; }
+h1 { font-size:clamp(1.9rem,4.5vw,2.8rem); line-height:1.15; letter-spacing:-.02em; max-width:var(--col); }
+.subhead { font-size:1.15rem; color:var(--ink2); margin-top:1rem; max-width:var(--col); }
+.byline { margin-top:1rem; font-size:.9rem; color:var(--fade); max-width:var(--col); }
+.actions { display:flex; flex-wrap:wrap; gap:.7rem; margin-top:1.4rem; }
+.btn { display:inline-block; padding:.75rem 1.2rem; border-radius:10px; font-weight:600; text-decoration:none; border:1px solid var(--ink); }
+.btn.primary { background:var(--ink); color:#fff; }
+.btn.ghost { color:var(--ink); background:#fff; }
+.note { margin-top:.8rem; font-size:.82rem; color:var(--fade); }
+.facts { list-style:none; display:grid; grid-template-columns:repeat(auto-fit,minmax(120px,1fr)); gap:.6rem; margin-top:1.8rem; }
+.facts li { min-width:0; padding:.8rem 1rem; background:var(--soft); border-radius:12px; font-size:.82rem; color:var(--ink2); line-height:1.3; overflow-wrap:anywhere; }
+.facts b { display:block; font-size:1.5rem; color:var(--ink); }
+section { padding-top:3rem; }
+h2 { font-size:1.5rem; line-height:1.25; letter-spacing:-.01em; margin-bottom:.8rem; max-width:var(--col); }
+section > p { max-width:var(--col); color:var(--ink2); margin-bottom:.8rem; }
+.tldr { display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:.8rem; }
+.tldr div { min-width:0; padding:1.1rem; border-radius:14px; background:var(--ink); color:#e9e9e6; font-size:.95rem; }
+.tldr b { display:block; color:#fff; margin-bottom:.3rem; }
+.machine { list-style:none; display:grid; grid-template-columns:repeat(auto-fit,minmax(105px,1fr)); gap:.5rem; margin:1rem 0 .5rem; }
+.machine li { min-width:0; padding:.7rem .8rem; border-radius:12px; border:2px solid; font-size:1.05rem; overflow-wrap:anywhere; }
+.machine b { display:block; font-size:.8rem; color:var(--fade); }
+.b-one { border-color:var(--one); } .b-few { border-color:var(--few); } .b-many { border-color:var(--many); }
+.legend { font-size:.85rem; color:var(--fade); }
+.legend span { font-weight:600; } .legend .one { color:var(--one); } .legend .few { color:var(--few); } .legend .many { color:var(--many); }
+.cards { list-style:none; display:grid; grid-template-columns:repeat(auto-fit,minmax(250px,1fr)); gap:.8rem; margin-top:1rem; }
+.cards li { min-width:0; padding:1rem 1.1rem; border:1px solid var(--rule); border-radius:14px; overflow-wrap:anywhere; }
+.cards h3 { font-size:1rem; margin-bottom:.3rem; }
+.cards p { font-size:.95rem; color:var(--ink2); }
+.cards .en { color:var(--fade); }
+.table-wrap { overflow-x:auto; margin-top:1rem; border:1px solid var(--rule); border-radius:12px; }
+table { width:100%; border-collapse:collapse; font-size:.9rem; min-width:640px; }
+th, td { text-align:left; vertical-align:top; padding:.65rem .8rem; border-bottom:1px solid var(--rule); }
+thead th { background:var(--soft); font-size:.72rem; letter-spacing:.06em; text-transform:uppercase; color:var(--ink2); }
+tbody th { font-weight:600; }
+tbody tr:last-child > * { border-bottom:none; }
+details { margin-top:.8rem; border:1px solid var(--rule); border-radius:12px; padding:.2rem 1rem; }
+details[open] { padding-bottom:1rem; }
+summary { cursor:pointer; font-weight:600; padding:.7rem 0; }
+details ul { padding-left:1.2rem; display:grid; gap:.4rem; color:var(--ink2); font-size:.95rem; max-width:var(--col); }
+details ul b { color:var(--ink); }
+.refs { font-size:.88rem; }
+table.heat { min-width:760px; }
+table.heat caption { text-align:left; padding:.6rem .8rem; font-size:.72rem; font-weight:700; letter-spacing:.08em; text-transform:uppercase; color:#7a5a00; background:#fff4d6; }
+table.heat td { text-align:center; font-weight:600; }
+table.heat .who { display:block; font-weight:400; font-size:.8rem; color:var(--fade); max-width:16rem; }
+.h1 { background:#F6EEFB; } .h2 { background:#E8D5F4; } .h3 { background:#D3B3EA; } .h4 { background:#B98ADB; color:#fff; }
+footer { max-width:var(--wide); margin:0 auto; padding:2rem 1.5rem 3rem; border-top:1px solid var(--rule); display:flex; gap:1.5rem; flex-wrap:wrap; font-size:.9rem; }
+@media (max-width:720px) { header { padding-top:1.5rem; } section { padding-top:2.2rem; } }
+@media (prefers-reduced-motion:reduce) { html { scroll-behavior:auto; } }
+</style>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to the case study</a>
+<nav class="topnav" aria-label="Breadcrumb">
+  <a href="../#projects">&larr; Back to portfolio</a>
+  <span class="series">Russian pedagogy &middot; Case study</span>
+</nav>
+
+<main id="main" tabindex="-1">
+<header>
+  <div class="label">Portfolio &middot; Russian pedagogy</div>
+  <h1>Teaching the Russian genitive to English speakers</h1>
+  <p class="subhead">A self-paced lab for adult A2 learners. Instead of a declension table, learners meet the case through six everyday jobs, discover the rules from evidence, and get feedback on <em>why</em> each answer is wrong.</p>
+  <p class="byline">By <strong>Ksenia Galaktionova</strong>, Russian teacher (15 years). Built in December 2026 for my American students. Pedagogy, content and error taxonomy are mine; I built the interface with AI-assisted coding.</p>
+  <div class="actions">
+    <a class="btn primary" href="https://clases-con-xenia.com/app/russian/lab/genitive">Open the live lab &rarr;</a>
+    <a class="btn ghost" href="https://clases-con-xenia.com/app/russian/lab/genitive/teacher">Teacher error map</a>
+    <a class="btn ghost" href="https://clases-con-xenia.com/app/russian/practica">Russian Practice</a>
+  </div>
+  <p class="note">The live lab opens without an account. About 25 minutes end to end; each activity can also be opened on its own.</p>
+  <ul class="facts" aria-label="At a glance">
+    <li><b>A2</b>CEFR level</li>
+    <li><b>6</b>can-do functions</li>
+    <li><b>9</b>activities</li>
+    <li><b>72</b>stress-marked nouns</li>
+    <li><b>14</b>L1-English error types</li>
+  </ul>
+</header>
+
+<section aria-labelledby="s1">
+  <div class="section-tag">01 &mdash; The idea in 30 seconds</div>
+  <h2 id="s1">Function first, then form, then feedback that names the error</h2>
+  <div class="tldr">
+    <div><b>The problem</b>English has no case endings, so learners recite the table and still say <span lang="ru" class="ru">нет вода́</span> in conversation.</div>
+    <div><b>The approach</b>Learners notice the change first, name the rule second, and then use it to do something they need.</div>
+    <div><b>The feedback</b>Every wrong answer is matched to one of 14 error types, explained in English with a Russian example.</div>
+  </div>
+</section>
+
+<section aria-labelledby="s2">
+  <div class="section-tag">02 &mdash; The core idea</div>
+  <h2 id="s2">The number machine replaces the most-feared table</h2>
+  <p>In the lab a slider moves from 0 to 30 and the noun re-inflects live. The rule card stays locked until the learner has tried enough numbers to guess the pattern. Here is the same noun, frozen:</p>
+  <ul class="machine" aria-label="яблоко after different numbers"><li class="b-one"><b>1</b><span lang="ru" class="ru">я́блоко</span></li><li class="b-few"><b>2</b><span lang="ru" class="ru">я́блока</span></li><li class="b-few"><b>4</b><span lang="ru" class="ru">я́блока</span></li><li class="b-many"><b>5</b><span lang="ru" class="ru">я́блок</span></li><li class="b-many"><b>11</b><span lang="ru" class="ru">я́блок</span></li><li class="b-one"><b>21</b><span lang="ru" class="ru">я́блоко</span></li><li class="b-few"><b>22</b><span lang="ru" class="ru">я́блока</span></li><li class="b-many"><b>25</b><span lang="ru" class="ru">я́блок</span></li>
+  </ul>
+  <p class="legend"><span class="one">1</span> nominative singular &middot; <span class="few">2&ndash;4</span> genitive singular &middot; <span class="many">5+ and 11&ndash;14</span> genitive plural. 21 and 22 behave like 1 and 2, but 11 does not, even though it &ldquo;ends in 1&rdquo;.</p>
+</section>
+
+<section aria-labelledby="s3">
+  <div class="section-tag">03 &mdash; CEFR alignment</div>
+  <h2 id="s3">Six jobs, six can-do statements</h2>
+  <p>The case is organised by what the learner wants to say, not by rows of endings. Each function is one CEFR-style can-do statement.</p>
+  <ul class="cards">
+      <li><h3>I can say what’s missing</h3><p><span lang="ru" class="ru">Нет молока́.</span> <span class="en">There’s no milk.</span></p></li>
+      <li><h3>I can say who has or doesn’t have something</h3><p><span lang="ru" class="ru">У меня́ нет вре́мени.</span> <span class="en">I have no time.</span></p></li>
+      <li><h3>I can count things and say your age</h3><p><span lang="ru" class="ru">Два биле́та. Пять биле́тов.</span> <span class="en">Two tickets. Five tickets.</span></p></li>
+      <li><h3>I can talk about quantity</h3><p><span lang="ru" class="ru">Мно́го друзе́й.</span> <span class="en">Lots of friends.</span></p></li>
+      <li><h3>I can describe containers, parts and owners</h3><p><span lang="ru" class="ru">Ча́шка ча́я. Маши́на бра́та.</span> <span class="en">A cup of tea. My brother’s car.</span></p></li>
+      <li><h3>I can say where you’re from, and with or without what</h3><p><span lang="ru" class="ru">Я из Испа́нии. Ко́фе без са́хара.</span> <span class="en">I’m from Spain. Coffee without sugar.</span></p></li>
+  </ul>
+</section>
+
+<section aria-labelledby="s4">
+  <div class="section-tag">04 &mdash; Error analysis</div>
+  <h2 id="s4">Every error has a name</h2>
+  <p>Distractors and feedback come from errors English speakers really make. Each type has three texts: what the learner reads, why it happens, and what the teacher can do in class. Four of the 14:</p>
+  
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th scope="col">Error</th><th scope="col">Learner → target</th><th scope="col">Why English speakers do it</th><th scope="col">Teaching move</th></tr></thead>
+        <tbody>
+        <tr>
+          <th scope="row">Dictionary form kept</th>
+          <td><span lang="ru" class="ru">нет вода́</span> → <span lang="ru" class="ru">нет воды́</span></td>
+          <td>English nouns never change, so the ending feels optional.</td>
+          <td>Contrast pairs aloud with a gesture: «<span lang="ru" class="ru">Есть вода</span> — <span lang="ru" class="ru">нет воды</span>». Make the “trigger words” (<span lang="ru" class="ru">нет</span>, <span lang="ru" class="ru">из</span>, <span lang="ru" class="ru">без</span>, <span lang="ru" class="ru">у</span>, 2+) visible on the board.</td>
+        </tr>
+        <tr>
+          <th scope="row">“Few” form after 5+</th>
+          <td><span lang="ru" class="ru">оди́ннадцать мину́ты</span> → <span lang="ru" class="ru">оди́ннадцать мину́т</span></td>
+          <td>The 2–4 form gets overextended, especially to 11–14, which end in 1–4.</td>
+          <td>Drill 11–14 separately: «<span lang="ru" class="ru">одиннадцать минут</span>, <span lang="ru" class="ru">двенадцать минут</span>…» — say why they’re “teens”.</td>
+        </tr>
+        <tr>
+          <th scope="row">Rule of 7 (ы after к, г…)</th>
+          <td><span lang="ru" class="ru">нет кни́гы</span> → <span lang="ru" class="ru">нет кни́ги</span></td>
+          <td>Learners apply -<span lang="ru" class="ru">а</span> → -<span lang="ru" class="ru">ы</span> mechanically; it’s a spelling rule, not grammar.</td>
+          <td>Teach the 7 letters once as a chant; it pays off in adjectives and plurals too.</td>
+        </tr>
+        <tr>
+          <th scope="row">First noun read as the “doer”</th>
+          <td><span lang="ru" class="ru">Брат есть у А́нны</span> → “the brother has Anna” → “Anna has a brother”</td>
+          <td>English meaning comes from word order; learners ignore endings (VanPatten’s First Noun Principle).</td>
+          <td>Flip word order in your own speech on purpose and ask “who has it?”.</td>
+        </tr>
+        </tbody>
+      </table>
+    </div>
+  <details>
+    <summary>All 14 error types</summary>
+    
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th scope="col">Error</th><th scope="col">Learner → target</th><th scope="col">Why English speakers do it</th><th scope="col">Teaching move</th></tr></thead>
+        <tbody>
+        <tr>
+          <th scope="row">Accusative instead of genitive</th>
+          <td><span lang="ru" class="ru">нет во́ду</span> → <span lang="ru" class="ru">нет воды́</span></td>
+          <td>Learners who already know -<span lang="ru" class="ru">у</span> from «<span lang="ru" class="ru">я вижу воду</span>» reuse the newest ending they learned.</td>
+          <td>Two columns: «<span lang="ru" class="ru">Я вижу</span> …» vs «<span lang="ru" class="ru">Нет</span> …». Same nouns, students sort the forms.</td>
+        </tr>
+        <tr>
+          <th scope="row">Plain plural after 2–4</th>
+          <td><span lang="ru" class="ru">два я́блоки</span> → <span lang="ru" class="ru">два я́блока</span></td>
+          <td>In English, two = plural. Logical — but Russian counts differently.</td>
+          <td>Number line on the board, coloured 1 / 2–4 / 5+. Students hold up the colour before saying the noun.</td>
+        </tr>
+        <tr>
+          <th scope="row">“Many” form after 2–4</th>
+          <td><span lang="ru" class="ru">два ключе́й</span> → <span lang="ru" class="ru">два ключа́</span></td>
+          <td>Learners hear “plural” and go straight to the longest form.</td>
+          <td>Slider game: the teacher calls numbers, students say only the ending.</td>
+        </tr>
+        <tr>
+          <th scope="row">Changed after 1</th>
+          <td><span lang="ru" class="ru">два́дцать оди́н биле́та</span> → <span lang="ru" class="ru">два́дцать оди́н биле́т</span></td>
+          <td>Once learners know that numbers trigger the genitive, they apply it to 1 as well.</td>
+          <td>Put 21 and 22 side by side on the number line and ask what decides: the last digit.</td>
+        </tr>
+        <tr>
+          <th scope="row">-ов on a feminine / neuter word</th>
+          <td><span lang="ru" class="ru">пять маши́нов</span> → <span lang="ru" class="ru">пять маши́н</span></td>
+          <td>-<span lang="ru" class="ru">ов</span> is the first plural genitive ending learners meet, so it spreads everywhere.</td>
+          <td>Sort cards by gender before forming the plural: “Is it a man’s word?”</td>
+        </tr>
+        <tr>
+          <th scope="row">-ов vs -ей mixed up</th>
+          <td><span lang="ru" class="ru">пять ключо́в</span> → <span lang="ru" class="ru">пять ключе́й</span></td>
+          <td>Two masculine endings, and the deciding letter is easy to overlook.</td>
+          <td>Highlight the last letter in colour. <span lang="ru" class="ru">Ж Ш Ч Щ Ь</span> → -<span lang="ru" class="ru">ей</span>; everything else → -<span lang="ru" class="ru">ов</span>.</td>
+        </tr>
+        <tr>
+          <th scope="row">Missing slip-in vowel</th>
+          <td><span lang="ru" class="ru">пять буты́лк</span> → <span lang="ru" class="ru">пять буты́лок</span></td>
+          <td>Learners correctly drop the ending, but don’t expect a new vowel to appear.</td>
+          <td>Say the “impossible” form aloud (<span lang="ru" class="ru">бутылк</span>!) — students hear why the vowel is needed.</td>
+        </tr>
+        <tr>
+          <th scope="row">Rebel word regularised</th>
+          <td><span lang="ru" class="ru">пять годо́в</span> → <span lang="ru" class="ru">пять лет</span></td>
+          <td>Learners apply the rule to the words it doesn’t cover (that’s actually a sign they know the rule).</td>
+          <td>Keep a “rebels wall” of 8 chunks; review them as phrases, not as grammar.</td>
+        </tr>
+        <tr>
+          <th scope="row">One vs many missed</th>
+          <td><span lang="ru" class="ru">нет ключе́й</span> → “one key” → “no keys at all”</td>
+          <td>Learners listen for the noun, not for its ending.</td>
+          <td>Minimal pairs by ear: students hold up one finger or a whole hand.</td>
+        </tr>
+        <tr>
+          <th scope="row">Owner and thing swapped</th>
+          <td><span lang="ru" class="ru">друг сестры́</span> → “the friend’s sister” → “the sister’s friend”</td>
+          <td>English ’s comes BEFORE the thing; Russian genitive comes AFTER it.</td>
+          <td>Map it on the board: «<span lang="ru" class="ru">машина брата</span>» = brother’s car — draw an arrow back.</td>
+        </tr>
+        </tbody>
+      </table>
+    </div>
+  </details>
+</section>
+
+<section aria-labelledby="s5">
+  <div class="section-tag">05 &mdash; Attention to detail</div>
+  <h2 id="s5">Accuracy you can check</h2>
+  <ul class="cards">
+    <li><h3>Stress on every word</h3><p>Stress moves in this case (<span lang="ru" class="ru">окно́</span> → <span lang="ru" class="ru">о́кон</span>), so every Russian word shows it. Learners never have to type it.</p></li>
+    <li><h3>Automatic content checks</h3><p>On every change, a test checks the stress marks, the spelling rule for <span lang="ru" class="ru">г к х ж ш ч щ</span>, complete noun paradigms, and that each item has exactly one right answer.</p></li>
+    <li><h3>Content separate from code</h3><p>All nouns, items, rules and feedback live in one data file. A new word or exercise is one line, with no change to the code.</p></li>
+    <li><h3>Recorded audio</h3><p>Every Russian phrase in the lab is recorded with ElevenLabs voices (multilingual v2); the browser voice is only a fallback.</p></li>
+  </ul>
+</section>
+
+<section aria-labelledby="s6">
+  <div class="section-tag">06 &mdash; Formative assessment</div>
+  <h2 id="s6">What the teacher sees</h2>
+  <p>Learners see states, not scores: &ldquo;solid&rdquo;, &ldquo;getting there&rdquo;, &ldquo;needs work&rdquo;. The teacher sees which error types each learner makes, with their real answers and a suggested move. If three of four students drop the slip-in vowel (<span lang="ru" class="ru">буты́лок</span>), that is a five-minute warm-up, not a re-teach of the genitive.</p>
+  <p>Below is the map for a <strong>sample class</strong>: four fictional learners with error profiles typical of English speakers. Their answers went through the lab&rsquo;s own diagnosis, so the labels and counts are what the lab really produces. Jake keeps the dictionary form; Emily&rsquo;s problem is counting; Priya has one spelling rule left.</p>
+  
+    <div class="table-wrap">
+      <table class="heat">
+        <caption>Sample data · fictional learners</caption>
+        <thead><tr><th scope="col">Learner</th><th scope="col">Right first time</th><th scope="col">Dictionary form kept</th><th scope="col">Accusative instead of genitive</th><th scope="col">Plain plural after 2–4</th><th scope="col">“Few” form after 5+</th><th scope="col">“Many” form after 2–4</th><th scope="col">Rule of 7 (ы after к, г…)</th><th scope="col">-ов on a feminine / neuter word</th><th scope="col">Missing slip-in vowel</th></tr></thead>
+        <tbody>
+        <tr>
+          <th scope="row">Emily<span class="who">Solid on the singular; the counting logic and slip-in vowels trip her.</span></th>
+          <td>72%</td><td class="h1">3</td><td class="h0"></td><td class="h3">16</td><td class="h4">30</td><td class="h0"></td><td class="h0"></td><td class="h0"></td><td class="h1">1</td>
+        </tr>
+        <tr>
+          <th scope="row">Jake<span class="who">Still treats endings as optional: keeps the dictionary form, reuses the accusative.</span></th>
+          <td>68%</td><td class="h4">30</td><td class="h2">14</td><td class="h0"></td><td class="h1">7</td><td class="h0"></td><td class="h0"></td><td class="h1">5</td><td class="h0"></td>
+        </tr>
+        <tr>
+          <th scope="row">Priya<span class="who">Nearly there; one spelling rule and the slip-in vowel are left.</span></th>
+          <td>95%</td><td class="h1">3</td><td class="h0"></td><td class="h0"></td><td class="h0"></td><td class="h0"></td><td class="h1">3</td><td class="h0"></td><td class="h1">2</td>
+        </tr>
+        <tr>
+          <th scope="row">Tom<span class="who">Overuses -ов and mixes singular and plural after numbers.</span></th>
+          <td>78%</td><td class="h2">10</td><td class="h0"></td><td class="h0"></td><td class="h0"></td><td class="h3">18</td><td class="h0"></td><td class="h2">9</td><td class="h1">1</td>
+        </tr>
+        </tbody>
+      </table>
+    </div>
+  <p class="note">Numbers are mistakes per error type over about 180 answers each. In the <a href="https://clases-con-xenia.com/app/russian/lab/genitive/teacher">live map</a> you can open each learner, see their real answers and the teaching move, or switch to your own answers. Real student data is visible only to me.</p>
+</section>
+
+<section aria-labelledby="s7">
+  <div class="section-tag">07 &mdash; More detail</div>
+  <h2 id="s7">Learning path, principles and trade-offs</h2>
+  <details>
+    <summary>The learning path: 9 activities and the principle behind each</summary>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th scope="col">Activity</th><th scope="col">What the learner does</th><th scope="col">Principle</th></tr></thead>
+        <tbody><tr><th scope="row"><span lang="ru" class="ru">Нет</span>! The empty fridge</th><td>Tap food; it disappears and its ending changes. Then predict the ending before it vanishes.</td><td>Input enhancement</td></tr><tr><th scope="row">Number machine</th><td>Slider 0–30: the noun re-inflects live on a colour-coded number line; the rule card unlocks only after exploration.</td><td>Guided discovery</td></tr><tr><th scope="row">Rule detective</th><td>Evidence → choose the rule → wrong rules refuted by counter-examples → apply to unseen words.</td><td>Inductive learning, transfer</td></tr><tr><th scope="row">Endings carry meaning</th><td>Items where the ending is the only cue: flipped word order, one-vs-all, whose-is-whose.</td><td>Processing Instruction</td></tr><tr><th scope="row">Build it</th><td>Typed production; every error is diagnosed; misses return at the end; items weighted to weak patterns.</td><td>Retrieval practice, adaptivity</td></tr><tr><th scope="row">Catch the slip</th><td>Sentences seeded with authentic L1-English errors, and some correct ones.</td><td>Noticing the gap</td></tr><tr><th scope="row">Lightning</th><td>60 seconds, score = correct − wrong.</td><td>Fluency</td></tr><tr><th scope="row">Friday dinner</th><td>One everyday task using all six functions; ends with a shopping list and can-do statements.</td><td>Task-based, can-do outcomes</td></tr><tr><th scope="row">Maps</th><td>Learner: mastery states, no percentages. Teacher: numbers, heatmap, teaching moves.</td><td>Formative assessment</td></tr></tbody>
+      </table>
+    </div>
+    <p class="note">Content: 72 high-frequency nouns, 54 production items, 21 error-detection sentences, 13 structured-input items and 9 discovery cases. Everyday topics that do not assume the learner lives in Russia.</p>
+  </details>
+  <details>
+    <summary>Design principles</summary>
+    <ul>
+      <li><b>Function before form.</b> The entry point is &ldquo;there&rsquo;s no milk / I&rsquo;m 25 / I&rsquo;m from Spain&rdquo;; endings are the tool for that job.</li>
+      <li><b>Notice, then name.</b> Learners see the change before the rule is stated (Schmidt&rsquo;s noticing).</li>
+      <li><b>Make the ending carry meaning.</b> Structured-input items where only the ending says who has what, to break the English first-noun strategy (VanPatten).</li>
+      <li><b>Diagnose, don&rsquo;t just mark.</b> &ldquo;Incorrect&rdquo; teaches nothing; the feedback names the error.</li>
+      <li><b>Retrieve, then automate.</b> Typed recall, misses repeated within the round, then a speed round.</li>
+    </ul>
+  </details>
+  <details>
+    <summary>Decisions and trade-offs</summary>
+    <ul>
+      <li><b>Typing without a Russian keyboard.</b> Latin input turns into Cyrillic as you type (<b>chashek</b> → <span lang="ru" class="ru">ча́шек</span>), plus an on-screen keyboard.</li>
+      <li><b>English as metalanguage.</b> A2 learners cannot yet learn grammar in Russian: short English explanations, Russian examples.</li>
+      <li><b>Partitive accepted.</b> <span lang="ru" class="ru">ча́ю</span> is accepted and labelled as colloquial, not marked wrong.</li>
+      <li><b>Fair diagnosis.</b> A counting slip never counts against the ending pattern, and the reverse.</li>
+      <li><b>Scope.</b> Singular patterns, the four frequent plural patterns and 9 irregular forms taught as chunks. Adjective agreement comes in the next lab.</li>
+    </ul>
+  </details>
+  <details>
+    <summary>How I would measure it at scale</summary>
+    <ul>
+      <li><b>Transfer, not recall:</b> pre/post on held-out nouns the learner never practised.</li>
+      <li><b>Error-type curves:</b> a good intervention makes one specific error drop, not just overall accuracy rise.</li>
+      <li><b>Sequencing comparison:</b> discovery-first vs rule-first on the same items; outcome = held-out accuracy at day 7.</li>
+    </ul>
+  </details>
+  <details>
+    <summary>References</summary>
+    <ul class="refs">
+      <li>Schmidt, R. (1990). The role of consciousness in second language learning. <em>Applied Linguistics</em>, 11(2).</li>
+      <li>Sharwood Smith, M. (1993). Input enhancement in instructed SLA. <em>Studies in Second Language Acquisition</em>, 15(2).</li>
+      <li>VanPatten, B. (Ed.) (2004). <em>Processing Instruction: Theory, Research, and Commentary</em>. Erlbaum.</li>
+      <li>Lyster, R., &amp; Ranta, L. (1997). Corrective feedback and learner uptake. <em>Studies in Second Language Acquisition</em>, 19(1).</li>
+      <li>Roediger, H. L., &amp; Karpicke, J. D. (2006). Test-enhanced learning. <em>Psychological Science</em>, 17(3).</li>
+      <li>Council of Europe (2020). <em>CEFR Companion Volume</em>.</li>
+    </ul>
+  </details>
+</section>
+</main>
+
+<footer>
+  <a href="../#projects">&larr; Back to portfolio</a>
+  <a href="https://clases-con-xenia.com/app/russian/lab/genitive">Open the live lab</a>
+  <a href="https://linkedin.com/in/ksenia-galaktionova-a60b30b0/">LinkedIn</a>
+  <a href="mailto:xenia13@protonmail.com">Get in touch</a>
+</footer>
+</body>
+</html>
